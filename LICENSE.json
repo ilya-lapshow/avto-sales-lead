@@ -1,7 +1,7 @@
 {
   "id": "AS45-1ABC0357EEC5FCF2DDF5",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Руководитель коммерческой команды",
   "agent": "avto-sales-lead",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "dd14c4a7d2142acd70db700115543dcbc2a7304547612256338a0136483f6a87"
+  "licensee": "public",
+  "terms_sha256": "398474cdbb4ab4323a7b46363bb4e57595f6ae3d4d9f7fee77effc2040e3ae5c",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

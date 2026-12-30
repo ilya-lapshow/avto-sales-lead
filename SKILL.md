@@ -1,7 +1,7 @@
 ---
 name: avto-sales-lead
 description: "Перевести план выручки в конкретные действия менеджеров и выявить причины недобора."
-license: "AutoStudio.io | AS45-1ABC0357EEC5FCF2DDF5 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-1ABC0357EEC5FCF2DDF5 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Руководитель коммерческой команды
 Перевести план выручки в конкретные действия менеджеров и выявить причины недобора.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-1ABC0357EEC5FCF2DDF5 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-1ABC0357EEC5FCF2DDF5 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
